@@ -1,0 +1,51 @@
+*{
+    margin-left: 0px;
+    margin-right: 0px;
+}
+/*margin: 1px 0px;
+1px-top and bottom ,0px-left and right
+if margin:1px 2px 3px 4px;
+1px-top,2px-right,3px-bottom,4px-left
+top,right,bottom,left*/
+
+
+ul{
+    background-color: black;
+    text-align: center;
+    margin-top: 0px;
+}
+ul li{
+    display: inline-block;
+    background-color: black;
+    margin-right: 10px;
+    color: white;
+    list-style-type: none;
+    height: 20px;
+    text-decoration: none;
+}
+ul li a{
+    text-decoration: none;
+    color:rgb(31, 29, 29);
+    background-color: yellow;
+    display: inline-block;
+    height: 20px;
+}
+a{
+    color: rgb(29, 30, 26);
+    background-color: rgb(104, 248, 104);
+    font-weight: bold;  
+}
+.b{
+    color: brown;
+    margin-top: 10px;
+}
+a:hover{
+    background-color: rgb(177, 177, 0);
+    height: 25px;
+     display: inline-block;
+     height: 20px;
+     color: black;
+     margin-left: 20px;
+     transition: 3s;
+     transform: rotate(90deg);
+}
